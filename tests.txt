@@ -1,0 +1,17 @@
+OK    Valid RSA-PSS signature
+OK    Signature size: 256 bytes
+OK    PSS signatures differ
+OK    Wrong public key rejected
+OK    Foreign signature rejected
+OK    Damaged signature rejected
+OK    Changed message rejected
+OK    Wrong padding rejected
+OK    Chunked verification
+OK    Missing key rejected
+OK    Zero chunk rejected
+OK    PKCS1 v1.5 signatures match and verify
+0 bytes: OK    Boundary case
+1 bytes: OK    Boundary case
+268435456 bytes: OK    Boundary case
+OK    Above 256 MiB rejected
+16 tests, 0 errors
